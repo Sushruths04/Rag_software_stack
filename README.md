@@ -1,45 +1,37 @@
-<p align="center"><img src="docs/banner.svg" alt="GRAFT Block Studio" width="100%"></p>
+<img src="docs/media/header.webp" width="100%" alt="GRAFT Block Studio. Build a document search test by connecting blocks.">
 
-<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri"></p>
+**Testing a document search usually means writing scripts.** Here you drag blocks onto a canvas, connect them and press run.
 
-<p align="center">
-<img src="studio/core-ui/screenshots/demo-canvas-light.png" width="95%" alt="The block canvas" title="The block canvas">
-<br><sub>The block canvas</sub></p>
+[Run it](#run-it) · [Prefer one click? Use GRAFT Studio](https://github.com/Sushruths04/Rag_web_pipeline)
 
-## At a glance
+## How it works
 
-```mermaid
-flowchart LR
-n0["Drag blocks"] --> n1["Wire them"]
-n1["Wire them"] --> n2["Validate"]
-n2["Validate"] --> n3["Run"]
-n3["Run"] --> n4["Inspect results"]
-classDef s fill:#eef2ff,stroke:#6366f1,stroke-width:2px,color:#111827
-class n0,n1,n2,n3,n4 s
-```
+<img src="docs/media/how-it-works.webp" width="100%" alt="1. Drag: Choose blocks from the list. 2. Connect: Wire them in the order you want. 3. Validate: The app checks that the wiring makes sense. 4. Run: Watch each step and open its results.">
 
-**Build RAG ground-truth pipelines by wiring blocks on a canvas, in the browser or as a desktop app.**
+<img src="studio/core-ui/screenshots/demo-canvas-light.png" width="100%" alt="The canvas: a list of blocks on the left and a connected pipeline in the middle">
 
-## Status
+## Where it stands
 
-Developer preview. 13 of 33 block types run for real; the rest are marked as planned in the app.
+This is a developer preview. **13 of 33 blocks run for real.** The app marks the others as planned. It works in the browser and as a desktop app.
 
 ## Run it
 
+You need Python and Node.js. Start the server:
+
 ```bash
+git clone https://github.com/Sushruths04/Rag_software_stack.git
+cd Rag_software_stack
 pip install -e . && pip install -r studio/backend/requirements.txt
 uvicorn studio.backend.api:app --port 8100
-(cd studio/core-ui && npm install && npm run dev)   # http://localhost:5190
 ```
 
-## Guides
+In a second terminal, start the canvas and open http://localhost:5190:
 
-Full block reference: `studio/core-ui/src/content/BLOCK_GUIDE.md`.
+```bash
+cd Rag_software_stack/studio/core-ui
+npm install && npm run dev
+```
 
-## Related
+What every block does: [block guide](studio/core-ui/src/content/BLOCK_GUIDE.md)
 
-- [Rag_web_pipeline](https://github.com/Sushruths04/Rag_web_pipeline): raw PDF to report, without wiring blocks
-
----
-
-The earlier, longer notes are kept in [docs/README_original.md](docs/README_original.md).
+<sub><a href="docs/README_previous.md">Earlier version of this page</a></sub>
