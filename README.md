@@ -1,12 +1,12 @@
-<img src="docs/media/header.webp" width="100%" alt="GRAFT Block Studio. Build a document search test by connecting blocks.">
+<img src="docs/media/header.webp" width="100%" alt="GRAFT Block Studio. Build document search tests by connecting blocks.">
 
-**Testing a document search usually means writing scripts.** Here you drag blocks onto a canvas, connect them and press run.
+GRAFT Block Studio lets you build a document search test without writing scripts. Drag blocks onto a canvas, connect them and press run.
 
 [Run it](#run-it) · [Prefer one click? Use GRAFT Studio](https://github.com/Sushruths04/Rag_web_pipeline)
 
 ## How it works
 
-<img src="docs/media/how-it-works.webp" width="100%" alt="1. Drag: Choose blocks from the list. 2. Connect: Wire them in the order you want. 3. Validate: The app checks that the wiring makes sense. 4. Run: Watch each step and open its results.">
+<img src="docs/media/how-it-works.webp" width="100%" alt="Drag: Choose blocks from the list. Connect: Wire them in the order you want. Validate: The app checks that the wiring makes sense. Run: Watch each step and open its results.">
 
 <img src="studio/core-ui/screenshots/demo-canvas-light.png" width="100%" alt="The canvas: a list of blocks on the left and a connected pipeline in the middle">
 
